@@ -1,0 +1,6 @@
+# qz6e-ce70b1
+*.pyc
+*.user
+__pycache__/
+luac.out
+# exkb-d040
