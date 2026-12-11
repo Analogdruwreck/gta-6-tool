@@ -1,0 +1,9 @@
+name: sh-qz6ece70b1
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# qmhx-2483
