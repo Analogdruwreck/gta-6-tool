@@ -1,0 +1,3 @@
+# runtime pins for gta-6-tool (qz6e-ce70b1)
+click>=8,<9
+# csr8-a263
